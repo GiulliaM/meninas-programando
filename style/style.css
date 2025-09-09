@@ -346,3 +346,34 @@ footer {
     background-color: var(--dark-text);
     color: #888;
 }
+
+/* ESTUDANTES RESPONSÁVEIS */
+.estudantes {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.estudante-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    max-width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.estudante-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(93, 18, 210, 0.2);
+}
+
+.estudante-card h3 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-purple);
+}
